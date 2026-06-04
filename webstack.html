@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Full Stack Architecture | ABACUS</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+"site-blue": "#3b82f6",
+"site-dark": "#0f172a",
+"site-light": "#f8fafc"
+}
+}
+}
+}
+</script>
+
+</head>
+
+<body class="bg-site-light text-slate-900">
+
+<!-- HERO SECTION -->
+
+<section class="min-h-screen bg-site-dark text-white flex items-center">
+
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+
+<div class="font-mono text-[10px] uppercase tracking-[0.35em] text-site-blue mb-6">
+WEB DEVELOPMENT
+</div>
+
+<h1 class="text-[clamp(4rem,10vw,9rem)] font-black uppercase leading-none">
+FULL STACK
+<br>
+ARCHITECTURE
+</h1>
+
+<p class="max-w-3xl mt-8 text-lg md:text-xl text-slate-300 leading-relaxed">
+Design, develop and deploy modern web applications using frontend technologies,
+backend services, databases and cloud infrastructure.
+</p>
+
+<a href="#about"
+class="inline-block mt-10 border border-site-blue px-8 py-4 font-mono text-sm uppercase tracking-widest hover:bg-site-blue transition">
+Explore More
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="py-28">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<div class="font-mono text-[10px] uppercase tracking-[0.35em] text-site-blue">
+OVERVIEW
+</div>
+
+<h2 class="text-[clamp(3rem,6vw,5rem)] font-black uppercase mt-4">
+What is Full Stack Architecture?
+</h2>
+
+<p class="mt-10 text-lg leading-relaxed text-slate-700 max-w-5xl">
+Full Stack Architecture is a software development approach that includes all the
+layers required to build and operate a complete web application. It consists of
+the frontend, backend, database, and deployment infrastructure working together
+as a single system. The frontend is the part of the application that users see
+and interact with, typically developed using HTML, CSS, JavaScript, React, or
+Angular. The backend handles business logic, authentication, API management,
+and communication with databases using technologies such as Node.js, Java,
+Python, or PHP.
+
+The database layer stores and manages application data using systems like
+MongoDB, MySQL, PostgreSQL, or Oracle. When a user performs an action, the
+frontend sends a request to the backend, which processes the request,
+interacts with the database if required, and returns the appropriate response.
+This creates a smooth flow of information throughout the application.
+
+Full Stack Architecture provides better integration between application layers,
+faster development cycles, easier maintenance, and improved scalability.
+Because developers understand the complete workflow of the application, they
+can troubleshoot issues more effectively and deliver feature-rich software
+solutions. This architecture is widely used in modern web and mobile
+applications because it supports flexibility, performance, security, and
+efficient project development.
+</p>
+
+</div>
+
+</section>
+
+<!-- ARCHITECTURE FLOW -->
+
+<section class="py-28 bg-white">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<div class="font-mono text-[10px] uppercase tracking-[0.35em] text-site-blue">
+WORKFLOW
+</div>
+
+<h2 class="text-[clamp(3rem,6vw,5rem)] font-black uppercase mt-4 mb-16">
+Architecture Flow
+</h2>
+
+<div class="grid md:grid-cols-4 gap-8 text-center">
+
+<div class="bg-site-dark text-white p-8 rounded-xl">
+<h3 class="text-2xl font-bold">Client</h3>
+<p class="mt-3 text-slate-300">Browser / User</p>
+</div>
+
+<div class="bg-site-blue text-white p-8 rounded-xl">
+<h3 class="text-2xl font-bold">Frontend</h3>
+<p class="mt-3">React, HTML, CSS, JS</p>
+</div>
+
+<div class="bg-site-dark text-white p-8 rounded-xl">
+<h3 class="text-2xl font-bold">Backend</h3>
+<p class="mt-3 text-slate-300">Node.js, Java, Python</p>
+</div>
+
+<div class="bg-site-blue text-white p-8 rounded-xl">
+<h3 class="text-2xl font-bold">Database</h3>
+<p class="mt-3">MongoDB, MySQL</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LAYERS -->
+
+<section class="py-28">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="font-mono text-[10px] uppercase tracking-[0.35em] text-site-blue">
+LAYERS
+</div>
+
+<h2 class="text-[clamp(3rem,6vw,5rem)] font-black uppercase mt-4 mb-16">
+Core Components
+</h2>
+
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+<div class="bg-white rounded-xl shadow-lg p-8">
+<div class="font-mono text-[10px] uppercase tracking-widest text-site-blue">
+Layer
+</div>
+<h3 class="text-2xl font-bold mt-3">Frontend</h3>
+<p class="mt-4 text-slate-600">
+Creates responsive and interactive user interfaces.
+</p>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-8">
+<div class="font-mono text-[10px] uppercase tracking-widest text-site-blue">
+Layer
+</div>
+<h3 class="text-2xl font-bold mt-3">Backend</h3>
+<p class="mt-4 text-slate-600">
+Handles APIs, authentication and business logic.
+</p>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-8">
+<div class="font-mono text-[10px] uppercase tracking-widest text-site-blue">
+Layer
+</div>
+<h3 class="text-2xl font-bold mt-3">Database</h3>
+<p class="mt-4 text-slate-600">
+Stores and manages application information securely.
+</p>
+</div>
+
+<div class="bg-white rounded-xl shadow-lg p-8">
+<div class="font-mono text-[10px] uppercase tracking-widest text-site-blue">
+Layer
+</div>
+<h3 class="text-2xl font-bold mt-3">Cloud</h3>
+<p class="mt-4 text-slate-600">
+Deploys and scales applications across servers.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TECHNOLOGIES -->
+
+<section class="py-28 bg-white">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<div class="font-mono text-[10px] uppercase tracking-[0.35em] text-site-blue">
+TECH STACK
+</div>
+
+<h2 class="text-[clamp(3rem,6vw,5rem)] font-black uppercase mt-4 mb-16">
+Popular Technologies
+</h2>
+
+<div class="flex flex-wrap gap-4">
+
+<span class="px-5 py-3 rounded-full bg-blue-100 text-blue-700 font-semibold">HTML</span>
+<span class="px-5 py-3 rounded-full bg-blue-100 text-blue-700 font-semibold">CSS</span>
+<span class="px-5 py-3 rounded-full bg-blue-100 text-blue-700 font-semibold">JavaScript</span>
+<span class="px-5 py-3 rounded-full bg-blue-100 text-blue-700 font-semibold">React</span>
+<span class="px-5 py-3 rounded-full bg-blue-100 text-blue-700 font-semibold">Node.js</span>
+<span class="px-5 py-3 rounded-full bg-blue-100 text-blue-700 font-semibold">Express.js</span>
+<span class="px-5 py-3 rounded-full bg-blue-100 text-blue-700 font-semibold">MongoDB</span>
+<span class="px-5 py-3 rounded-full bg-blue-100 text-blue-700 font-semibold">MySQL</span>
+<span class="px-5 py-3 rounded-full bg-blue-100 text-blue-700 font-semibold">Docker</span>
+<span class="px-5 py-3 rounded-full bg-blue-100 text-blue-700 font-semibold">AWS</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ADVANTAGES -->
+
+<section class="py-28">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<div class="font-mono text-[10px] uppercase tracking-[0.35em] text-site-blue">
+BENEFITS
+</div>
+
+<h2 class="text-[clamp(3rem,6vw,5rem)] font-black uppercase mt-4 mb-16">
+Advantages
+</h2>
+
+<ul class="grid md:grid-cols-2 gap-6 text-lg">
+
+<li>✓ Faster development process</li>
+<li>✓ Better integration between layers</li>
+<li>✓ Improved scalability</li>
+<li>✓ Easier maintenance and debugging</li>
+<li>✓ Strong understanding of complete application workflow</li>
+<li>✓ High demand in modern software industry</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section class="py-28 bg-white">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<div class="font-mono text-[10px] uppercase tracking-[0.35em] text-site-blue">
+LEARNING ROADMAP
+</div>
+
+<h2 class="text-[clamp(3rem,6vw,5rem)] font-black uppercase mt-4 mb-16">
+Full Stack Developer Roadmap
+</h2>
+
+<div class="space-y-8">
+
+<div class="bg-slate-50 p-8 rounded-xl border-l-4 border-site-blue">
+<h3 class="text-2xl font-bold">Step 1: Learn HTML & CSS</h3>
+<p class="mt-3 text-slate-600">
+Understand webpage structure, forms, layouts, flexbox, grid and responsive design.
+</p>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+class="text-site-blue font-semibold">
+Study Material →
+</a>
+</div>
+
+<div class="bg-slate-50 p-8 rounded-xl border-l-4 border-site-blue">
+<h3 class="text-2xl font-bold">Step 2: Learn JavaScript</h3>
+<p class="mt-3 text-slate-600">
+Variables, functions, DOM manipulation, ES6 concepts and asynchronous programming.
+</p>
+<a href="https://javascript.info/"
+class="text-site-blue font-semibold">
+Study Material →
+</a>
+</div>
+
+<div class="bg-slate-50 p-8 rounded-xl border-l-4 border-site-blue">
+<h3 class="text-2xl font-bold">Step 3: Learn Git & GitHub</h3>
+<p class="mt-3 text-slate-600">
+Version control, repositories, commits, branches and collaboration.
+</p>
+<a href="https://docs.github.com/en/get-started"
+class="text-site-blue font-semibold">
+Study Material →
+</a>
+</div>
+
+<div class="bg-slate-50 p-8 rounded-xl border-l-4 border-site-blue">
+<h3 class="text-2xl font-bold">Step 4: Learn React</h3>
+<p class="mt-3 text-slate-600">
+Components, hooks, routing, state management and API integration.
+</p>
+<a href="https://react.dev/"
+class="text-site-blue font-semibold">
+Study Material →
+</a>
+</div>
+
+<div class="bg-slate-50 p-8 rounded-xl border-l-4 border-site-blue">
+<h3 class="text-2xl font-bold">Step 5: Learn Backend Development</h3>
+<p class="mt-3 text-slate-600">
+Node.js, Express.js, REST APIs, Authentication and JWT.
+</p>
+<a href="https://nodejs.org/en/docs"
+class="text-site-blue font-semibold">
+Study Material →
+</a>
+</div>
+
+<div class="bg-slate-50 p-8 rounded-xl border-l-4 border-site-blue">
+<h3 class="text-2xl font-bold">Step 6: Learn Databases</h3>
+<p class="mt-3 text-slate-600">
+MongoDB, MySQL, CRUD operations and database design.
+</p>
+<a href="https://www.mongodb.com/docs/"
+class="text-site-blue font-semibold">
+Study Material →
+</a>
+</div>
+
+<div class="bg-slate-50 p-8 rounded-xl border-l-4 border-site-blue">
+<h3 class="text-2xl font-bold">Step 7: Deployment & Cloud</h3>
+<p class="mt-3 text-slate-600">
+Docker, AWS, CI/CD pipelines and production deployment.
+</p>
+<a href="https://aws.amazon.com/getting-started/"
+class="text-site-blue font-semibold">
+Study Material →
+</a>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="py-28">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<div class="font-mono text-[10px] uppercase tracking-[0.35em] text-site-blue">
+PROGRESS TRACKER
+</div>
+
+<h2 class="text-[clamp(3rem,6vw,5rem)] font-black uppercase mt-4 mb-16">
+Track Your Learning Journey
+</h2>
+
+<div class="grid md:grid-cols-2 gap-6">
+
+<label class="flex items-center gap-4 bg-white p-6 rounded-xl shadow">
+<input type="checkbox" class="w-6 h-6 roadmap-checkbox">
+<span class="text-lg">HTML & CSS Completed</span>
+</label>
+
+<label class="flex items-center gap-4 bg-white p-6 rounded-xl shadow">
+<input type="checkbox" class="w-6 h-6 roadmap-checkbox">
+<span class="text-lg">JavaScript Completed</span>
+</label>
+
+<label class="flex items-center gap-4 bg-white p-6 rounded-xl shadow">
+<input type="checkbox" class="w-6 h-6 roadmap-checkbox">
+<span class="text-lg">Git & GitHub Completed</span>
+</label>
+
+<label class="flex items-center gap-4 bg-white p-6 rounded-xl shadow">
+<input type="checkbox" class="w-6 h-6 roadmap-checkbox">
+<span class="text-lg">React Completed</span>
+</label>
+
+<label class="flex items-center gap-4 bg-white p-6 rounded-xl shadow">
+<input type="checkbox" class="w-6 h-6 roadmap-checkbox">
+<span class="text-lg">Backend Completed</span>
+</label>
+
+<label class="flex items-center gap-4 bg-white p-6 rounded-xl shadow">
+<input type="checkbox" class="w-6 h-6 roadmap-checkbox">
+<span class="text-lg">Database Completed</span>
+</label>
+
+<label class="flex items-center gap-4 bg-white p-6 rounded-xl shadow">
+<input type="checkbox" class="w-6 h-6 roadmap-checkbox">
+<span class="text-lg">Deployment Completed</span>
+</label>
+
+</div>
+
+<div class="mt-10">
+
+<div class="w-full bg-slate-200 rounded-full h-6">
+<div id="progressBar"
+class="bg-site-blue h-6 rounded-full text-white text-center text-sm"
+style="width:0%">
+0%
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="bg-site-dark text-white py-16">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<div class="font-mono text-[10px] uppercase tracking-[0.35em] text-site-blue">
+ABACUS
+</div>
+
+<h3 class="text-3xl font-bold mt-4">
+Full Stack Architecture
+</h3>
+
+<p class="mt-4 text-slate-400">
+
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+const checkboxes =
+document.querySelectorAll('.roadmap-checkbox');
+
+const progressBar =
+document.getElementById('progressBar');
+
+function updateProgress() {
+
+const checked =
+document.querySelectorAll(
+'.roadmap-checkbox:checked'
+).length;
+
+const total = checkboxes.length;
+
+const progress =
+Math.round((checked / total) * 100);
+
+progressBar.style.width =
+progress + "%";
+
+progressBar.innerText =
+progress + "%";
+}
+
+checkboxes.forEach(box => {
+box.addEventListener(
+'change',
+updateProgress
+);
+});
+
+</script>
+
+</body>
+</html>
